@@ -1,0 +1,3273 @@
+{
+  "version": 1,
+  "importedAt": "2026-08-20T12:52:56.979060+00:00",
+  "source": "Kostenplanung.xlsx",
+  "projects": [
+    {
+      "id": "house-project",
+      "name": "Hausprojekt",
+      "type": "Haus",
+      "description": "Neubau, Innenausbau und Außenanlagen",
+      "color": "#1f6b4f",
+      "icon": "house",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project-1787230966392-8be3a9593d7b58",
+      "createdAt": "2026-08-20T13:02:46.392Z",
+      "name": "test",
+      "type": "Auto",
+      "color": "#477a91",
+      "description": ""
+    }
+  ],
+  "budgets": [
+    {
+      "id": "budget-andi",
+      "projectId": "house-project",
+      "name": "Andi",
+      "amount": 40560.12,
+      "note": ""
+    },
+    {
+      "id": "budget-baukonto",
+      "projectId": "house-project",
+      "name": "Baukonto",
+      "amount": 9028.8,
+      "note": "",
+      "depositPlans": []
+    },
+    {
+      "id": "budget-bar",
+      "projectId": "house-project",
+      "name": "Bar",
+      "amount": 1942.5,
+      "note": "130€ fehlen noch von Alex"
+    }
+  ],
+  "investments": [
+    {
+      "id": "house-3-planerstellung",
+      "projectId": "house-project",
+      "name": "Planerstellung",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 3000,
+      "actualAmount": 3000,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-4-bauhutte",
+      "projectId": "house-project",
+      "name": "Bauhütte",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 400,
+      "actualAmount": 300,
+      "priority": null,
+      "notes": "8 Wochen",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-5-baustellen-wc",
+      "projectId": "house-project",
+      "name": "Baustellen WC",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 384,
+      "actualAmount": 361.31,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-8f24aed44005",
+          "type": "invoice",
+          "date": "",
+          "reference": "Rechnung 2976 MoserBau",
+          "amount": 361.31,
+          "paid": true,
+          "notes": "Rechnung 2976 MoserBau: 361,31€ in dieser Position enthalten",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-6-baggerarbeiten-kies-exkl-stutzmauer",
+      "projectId": "house-project",
+      "name": "Baggerarbeiten + Kies (exkl. Stützmauer)",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 22238.4,
+      "actualAmount": 22091.24,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-8ba94c4e04f1",
+          "type": "invoice",
+          "date": "2024-07-29",
+          "reference": "Rechnung Nr. 240402 (29.07.2024)",
+          "amount": 5796.41,
+          "paid": true,
+          "notes": "Rechnung Nr. 240402 (29.07.2024): 5796,41€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-41f7cbf0025b",
+          "type": "invoice",
+          "date": "2024-08-27",
+          "reference": "Rechnung Nr. 240527 (27.08.2024)",
+          "amount": 1200.19,
+          "paid": true,
+          "notes": "Rechnung Nr. 240527 (27.08.2024): 1200,19€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-ae163a010360",
+          "type": "invoice",
+          "date": "",
+          "reference": "Rechnung 2976 MoserBau",
+          "amount": 6729.6,
+          "paid": true,
+          "notes": "Rechnung 2976 MoserBau: 6729,60€ in dieser Position enthalten",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-aa191617946d",
+          "type": "invoice",
+          "date": "2025-05-15",
+          "reference": "Rechnung Nr. 250230 (15.05.2025)",
+          "amount": 6865.04,
+          "paid": true,
+          "notes": "Rechnung Nr. 250230 (15.05.2025): 6865,04€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-b7067f89af5a",
+          "type": "payment",
+          "date": "2025-05-28",
+          "reference": "Bar Schauer Alex (bezahlt am 28.05.2025)",
+          "amount": 1496,
+          "paid": true,
+          "notes": "Bar Schauer Alex (bezahlt am 28.05.2025): 1496€ (aufgerundet auf 1500€)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-7-bodenplatte-sockel-53500-stutzmauer-beton-15583-80",
+      "projectId": "house-project",
+      "name": "Bodenplatte + Sockel (53500€)\n+ Stützmauer Beton (15583,80 €)",
+      "category": "Haus, Garten",
+      "status": "completed",
+      "plannedAmount": 69083.8,
+      "actualAmount": 75370,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-3e56448b8866",
+          "type": "payment",
+          "date": "",
+          "reference": "Roman 170€ (aufgerundet von 164)",
+          "amount": 170,
+          "paid": true,
+          "notes": "Roman 170€ (aufgerundet von 164)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-0d1ad9751823",
+          "type": "payment",
+          "date": "",
+          "reference": "Brandy 18,5 Std x33€",
+          "amount": 620,
+          "paid": true,
+          "notes": "Brandy 18,5 Std x33€: 620€ (aufgerundet)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-bed31f303718",
+          "type": "invoice",
+          "date": "",
+          "reference": "1 Teilrechnung 33872,40€",
+          "amount": 33872.4,
+          "paid": true,
+          "notes": "1 Teilrechnung 33872,40€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-a0b8888a3216",
+          "type": "invoice",
+          "date": "",
+          "reference": "2. Teilrechnung 22581,60€",
+          "amount": 22581.6,
+          "paid": true,
+          "notes": "2. Teilrechnung 22581,60€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-88f02cb47d99",
+          "type": "invoice",
+          "date": "",
+          "reference": "Rechnung 2976",
+          "amount": 8476.32,
+          "paid": true,
+          "notes": "Rechnung 2976: 8476,32€ (davon 6729,60€ für Kies -> ist in Position Baggerarbeiten + Kies enthalten; 36,31€ sind bei der Position \"Baustellen WC\" enthalten)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-73f78c1cd636",
+          "type": "payment",
+          "date": "2025-05-19",
+          "reference": "Bar",
+          "amount": 6000,
+          "paid": true,
+          "notes": "Bar: 6000€ (bezahlt am 19.05.2025)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-6a4adbb67672",
+          "type": "payment",
+          "date": "2025-05-19",
+          "reference": "Bar",
+          "amount": 700,
+          "paid": true,
+          "notes": "Bar: 700€ (bezahlt am 19.05.2025)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-b473753f3e95",
+          "type": "invoice",
+          "date": "2025-05-20",
+          "reference": "Rechnung Nr. 3051 (20.05.2025)",
+          "amount": 10040.59,
+          "paid": true,
+          "notes": "Rechnung Nr. 3051 (20.05.2025): 10040,59€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-8-stutzmauer-stein",
+      "projectId": "house-project",
+      "name": "Stützmauer (Stein)",
+      "category": "Garten",
+      "status": "completed",
+      "plannedAmount": 30000,
+      "actualAmount": 25189.66,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-97f1b208d811",
+          "type": "payment",
+          "date": "2025-08-02",
+          "reference": "Bar 02.08.2025 (Glasl Franz)",
+          "amount": 5000,
+          "paid": true,
+          "notes": "Bar 02.08.2025 (Glasl Franz): 5000€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-6f6d2e571d15",
+          "type": "invoice",
+          "date": "2025-08-02",
+          "reference": "Rechnung 2025-9 (02.08.2025)",
+          "amount": 18000,
+          "paid": true,
+          "notes": "Rechnung 2025-9 (02.08.2025): 18000€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-8be8024282af",
+          "type": "invoice",
+          "date": "2025-08-07",
+          "reference": "Rechnung 22607 Eder (07.08.2025)",
+          "amount": 459.6,
+          "paid": true,
+          "notes": "Rechnung 22607 Eder (07.08.2025): 459,60€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-27f07fadfbe4",
+          "type": "invoice",
+          "date": "2025-08-22",
+          "reference": "Rechnung 250530 (22.08.2025)",
+          "amount": 1730.06,
+          "paid": true,
+          "notes": "Rechnung 250530 (22.08.2025): 1730,06€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-9-rohbau-dachstuhl-kran-gerust",
+      "projectId": "house-project",
+      "name": "Rohbau + Dachstuhl + Kran + Gerüst",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 137474.22,
+      "actualAmount": 135077.79,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-869a57d5bf38",
+          "type": "payment",
+          "date": "",
+          "reference": "1. Teilzahlung",
+          "amount": 26124.69,
+          "paid": true,
+          "notes": "1. Teilzahlung: 26 124,69€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-c9436540549c",
+          "type": "payment",
+          "date": "",
+          "reference": "2. Teilzahlung",
+          "amount": 54787.53,
+          "paid": true,
+          "notes": "2. Teilzahlung: 54 787,53€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2f4237f30a09",
+          "type": "invoice",
+          "date": "",
+          "reference": "Schlussrechnung",
+          "amount": 39165.57,
+          "paid": true,
+          "notes": "Schlussrechnung: 39 165,57€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-77a89b2cf7bf",
+          "type": "payment",
+          "date": "",
+          "reference": "Kran Aufstellen",
+          "amount": 90,
+          "paid": true,
+          "notes": "Kran Aufstellen: 90€ (3 Std x30€)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-3642e36ed1a8",
+          "type": "payment",
+          "date": "",
+          "reference": "Leon (Weisshaidinger) 10 Std x 18€",
+          "amount": 180,
+          "paid": true,
+          "notes": "Leon (Weisshaidinger) 10 Std x 18€: 180€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2d9d4ecce51a",
+          "type": "payment",
+          "date": "",
+          "reference": "Daniel (Broat) 36 Std x25€",
+          "amount": 900,
+          "paid": true,
+          "notes": "Daniel (Broat) 36 Std x25€: 900€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-5e26912df3bc",
+          "type": "payment",
+          "date": "",
+          "reference": "Facharbeiter (15.06.)",
+          "amount": 160,
+          "paid": true,
+          "notes": "Facharbeiter (15.06.): 160€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-98ed05fd2431",
+          "type": "payment",
+          "date": "",
+          "reference": "Facharbeiter (15.06.)",
+          "amount": 170,
+          "paid": true,
+          "notes": "Facharbeiter (15.06.): 170€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-579a8a2913de",
+          "type": "payment",
+          "date": "",
+          "reference": "Leon (21.06.) 38,5 Std 780€ (aufgerundet auf 800)",
+          "amount": 780,
+          "paid": true,
+          "notes": "Leon (21.06.) 38,5 Std 780€ (aufgerundet auf 800)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-c8ec9fa07767",
+          "type": "payment",
+          "date": "",
+          "reference": "Daniel (Broat) (21.06.) 165€ (aufgerundet auf 170)",
+          "amount": 165,
+          "paid": true,
+          "notes": "Daniel (Broat) (21.06.) 165€ (aufgerundet auf 170)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-95d34f8b7c2c",
+          "type": "payment",
+          "date": "",
+          "reference": "Daniel (Broat) (12.07.)",
+          "amount": 675,
+          "paid": true,
+          "notes": "Daniel (Broat) (12.07.): 675€ (aufgerundet auf 680€)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-5f9dd53e026a",
+          "type": "payment",
+          "date": "",
+          "reference": "Georg Bruneder (10.07.)",
+          "amount": 900,
+          "paid": true,
+          "notes": "Georg Bruneder (10.07.): 900€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-23d99cae02d7",
+          "type": "invoice",
+          "date": "",
+          "reference": "Rechnung Inoffiziell (17.07. an Georg Bruneder übergeben)",
+          "amount": 11694.26,
+          "paid": true,
+          "notes": "Rechnung Inoffiziell (17.07. an Georg Bruneder übergeben): 11694,26€ (aufgerundet auf 11670€)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-0de874f3cbff",
+          "type": "payment",
+          "date": "2024-07-26",
+          "reference": "Michi (14,5 Std) 26.07.2024",
+          "amount": 370,
+          "paid": true,
+          "notes": "Michi (14,5 Std) 26.07.2024: 370€ (362,5€ aufgerundet auf 370€)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-1e42a8f2e716",
+          "type": "payment",
+          "date": "2024-07-26",
+          "reference": "Sid (Stiege herrichten) 26.07.2024",
+          "amount": 130,
+          "paid": true,
+          "notes": "Sid (Stiege herrichten) 26.07.2024: 130€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-57580312725f",
+          "type": "payment",
+          "date": "2024-08-16",
+          "reference": "Leon 16.08.2024",
+          "amount": 190,
+          "paid": true,
+          "notes": "Leon 16.08.2024: 190€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-3018ebbdae3f",
+          "type": "payment",
+          "date": "2024-08-16",
+          "reference": "(großer) Michi (16.08.2024)",
+          "amount": 180,
+          "paid": true,
+          "notes": "(großer) Michi (16.08.2024): 180€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-10-trockenbau",
+      "projectId": "house-project",
+      "name": "Trockenbau",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 0,
+      "actualAmount": 2958.69,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-c7f304a1e6dd",
+          "type": "invoice",
+          "date": "2024-11-05",
+          "reference": "Rechnung 1254/24/R (05.11.2024)",
+          "amount": 1588.69,
+          "paid": true,
+          "notes": "Rechnung 1254/24/R (05.11.2024): 1588,69€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-ddb2ad7d2400",
+          "type": "payment",
+          "date": "2024-11-05",
+          "reference": "Bar (05.11.2024)",
+          "amount": 1370,
+          "paid": true,
+          "notes": "Bar (05.11.2024): 1370€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-11-wandbundige-profile-fur-sockelleiste",
+      "projectId": "house-project",
+      "name": "Wandbündige Profile für Sockelleiste",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 0,
+      "actualAmount": 360,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-c31cad9c3310",
+          "type": "payment",
+          "date": "2025-02-07",
+          "reference": "RE250081",
+          "amount": 360,
+          "paid": true,
+          "notes": "RE250081: 360€ (07.02.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-12-spengler-dachdecker-dachschindel",
+      "projectId": "house-project",
+      "name": "Spengler + Dachdecker + Dachschindel",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 49000,
+      "actualAmount": 41436.73,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-e449d8dadc73",
+          "type": "invoice",
+          "date": "2025-02-12",
+          "reference": "Rechnung 241030 (12.02.2025)",
+          "amount": 41436.73,
+          "paid": true,
+          "notes": "Rechnung 241030 (12.02.2025): 41436,73€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-13-fenster-hausture",
+      "projectId": "house-project",
+      "name": "Fenster + Haustüre",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 53000,
+      "actualAmount": 50513.84,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-5fd709b608ce",
+          "type": "invoice",
+          "date": "2024-04-17",
+          "reference": "Anzahlungsrechnung (17.04.2024)",
+          "amount": 23280.41,
+          "paid": true,
+          "notes": "Anzahlungsrechnung (17.04.2024): 23280,41€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-04fbd8167372",
+          "type": "invoice",
+          "date": "2024-06-30",
+          "reference": "Rechnung 2402936 (30.06.2024)",
+          "amount": 7230,
+          "paid": true,
+          "notes": "Rechnung 2402936 (30.06.2024): 7230,00€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-6808ef288f18",
+          "type": "invoice",
+          "date": "2024-06-30",
+          "reference": "Rechnung 24319977 (30.06.2024)",
+          "amount": 13744.29,
+          "paid": true,
+          "notes": "Rechnung 24319977 (30.06.2024): 13744,29€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-b6fa4a8b76c6",
+          "type": "payment",
+          "date": "",
+          "reference": "Bar (31.07.)",
+          "amount": 2440,
+          "paid": true,
+          "notes": "Bar (31.07.): 2440€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-c5a3460ca479",
+          "type": "invoice",
+          "date": "2024-11-11",
+          "reference": "Rechnung 24533188 (11.11.2024)",
+          "amount": 1819.14,
+          "paid": true,
+          "notes": "Rechnung 24533188 (11.11.2024): 1819,14",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-14-innenturen",
+      "projectId": "house-project",
+      "name": "Innentüren",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 13580,
+      "actualAmount": 12799.38,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-6ba082fe4095",
+          "type": "invoice",
+          "date": "2024-06-30",
+          "reference": "Rechnung 2403475 (30.06.2024)",
+          "amount": 1751.5,
+          "paid": true,
+          "notes": "Rechnung 2403475 (30.06.2024): 1751,50€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-8a9480163aea",
+          "type": "payment",
+          "date": "2025-07-18",
+          "reference": "Haidinger Mario Bar (18.07.2025)",
+          "amount": 1200,
+          "paid": true,
+          "notes": "Haidinger Mario Bar (18.07.2025): 1200€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-1e4dd2607a49",
+          "type": "invoice",
+          "date": "2025-07-20",
+          "reference": "Rechnung 2503808 (20.07.2025)",
+          "amount": 9847.88,
+          "paid": true,
+          "notes": "Rechnung 2503808 (20.07.2025): 9847,88€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-15-brandschutzturen-inkl-montage",
+      "projectId": "house-project",
+      "name": "Brandschutztüren (inkl. Montage)",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 2300,
+      "actualAmount": 2164.78,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-8d8646555fd6",
+          "type": "invoice",
+          "date": "2025-10-09",
+          "reference": "Rechnung Nr. 99553003 (09.10.2025)",
+          "amount": 1914.78,
+          "paid": true,
+          "notes": "Rechnung Nr. 99553003 (09.10.2025): 1914,78€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-b2789ad4d418",
+          "type": "payment",
+          "date": "2026-02-27",
+          "reference": "Bar (27.02.2026)",
+          "amount": 250,
+          "paid": true,
+          "notes": "Bar (27.02.2026): 250€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-16-garagentor-inkl-montage",
+      "projectId": "house-project",
+      "name": "Garagentor (inkl. Montage)",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 4796.4,
+      "actualAmount": 4340.65,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-b32bd3f485a0",
+          "type": "invoice",
+          "date": "2025-02-20",
+          "reference": "Beleg-Nr. 99545565 (20.02.2025)",
+          "amount": 3890.65,
+          "paid": true,
+          "notes": "Beleg-Nr. 99545565 (20.02.2025): 3890,65€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-a88496af8c5c",
+          "type": "payment",
+          "date": "2025-03-20",
+          "reference": "Montage Bar (20.03.2025)",
+          "amount": 450,
+          "paid": true,
+          "notes": "Montage Bar (20.03.2025): 450€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-17-ofen",
+      "projectId": "house-project",
+      "name": "Ofen",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 12200,
+      "actualAmount": 11657.63,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-45e53a7ffe04",
+          "type": "payment",
+          "date": "2025-03-04",
+          "reference": "Revisionsdeckel Kasberger (04.03.2025)",
+          "amount": 101.63,
+          "paid": true,
+          "notes": "Revisionsdeckel Kasberger (04.03.2025): 101,63",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-18-installateur-ohne-zisterne-und-entkalkungsanlage",
+      "projectId": "house-project",
+      "name": "Installateur (ohne Zisterne und Entkalkungsanlage)",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 50000,
+      "actualAmount": 50026.59,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-bc4eafb3f540",
+          "type": "invoice",
+          "date": "2025-03-12",
+          "reference": "Rechnung RE25/00040",
+          "amount": 7181.18,
+          "paid": true,
+          "notes": "Rechnung RE25/00040: 7181,18€ (12.03.2025)",
+          "files": []
+        },
+        {
+          "id": "legacy-72c3f17a880b",
+          "type": "invoice",
+          "date": "2025-03-26",
+          "reference": "Rechnung RE25/00050",
+          "amount": 24195.83,
+          "paid": true,
+          "notes": "Rechnung RE25/00050: 24195,83€ (26.03.2025)",
+          "files": []
+        },
+        {
+          "id": "legacy-9191f619b5cc",
+          "type": "invoice",
+          "date": "2025-09-03",
+          "reference": "Rechnung RE25/00184",
+          "amount": 11402.46,
+          "paid": true,
+          "notes": "Rechnung RE25/00184: 11402,46€ (03.09.2025) -Zisterne ist eigener Punkt und wurde herausgerechnet",
+          "files": []
+        },
+        {
+          "id": "legacy-f85111e15f12",
+          "type": "invoice",
+          "date": "2025-09-03",
+          "reference": "Rechnung RE25/00178",
+          "amount": 3461.02,
+          "paid": true,
+          "notes": "Rechnung RE25/00178: 3461,02€ (03.09.2025)",
+          "files": []
+        },
+        {
+          "id": "legacy-638a046206bc",
+          "type": "payment",
+          "date": "2026-05-26",
+          "reference": "Bar (26.05.2026)",
+          "amount": 3700,
+          "paid": true,
+          "notes": "Bar (26.05.2026): 3700€",
+          "files": []
+        },
+        {
+          "id": "legacy-805676a144c2",
+          "type": "payment",
+          "date": "",
+          "reference": "WRL Verlängerung (Amazon)",
+          "amount": 86.1,
+          "paid": true,
+          "notes": "WRL Verlängerung (Amazon): 86,10€",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "house-19-sanitar-badezimmer-wc",
+      "projectId": "house-project",
+      "name": "Sanitär Badezimmer + WC",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 18000,
+      "actualAmount": 7463.48,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-9817a9435b4c",
+          "type": "invoice",
+          "date": "2025-06-06",
+          "reference": "Rechnung-Nr",
+          "amount": 155.8,
+          "paid": true,
+          "notes": "Rechnung-Nr: 6787R036615: 155,80€ (06.06.2025) Wohnfreuden Waschbecken",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2638f4eb57d9",
+          "type": "invoice",
+          "date": "2025-09-03",
+          "reference": "Rechnung RE25/00179",
+          "amount": 7307.68,
+          "paid": true,
+          "notes": "Rechnung RE25/00179: 7307,68€ (03.09.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-20-badheizkorper",
+      "projectId": "house-project",
+      "name": "Badheizkörper",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 1500,
+      "actualAmount": 1063.26,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-24db0c5f5a63",
+          "type": "payment",
+          "date": "2026-01-25",
+          "reference": "Megabad (25.01.2026)",
+          "amount": 1063.26,
+          "paid": true,
+          "notes": "Megabad (25.01.2026): 1063,26€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-21-zisterne-inkl-geschatzte-arbeitskosten",
+      "projectId": "house-project",
+      "name": "Zisterne (inkl. geschätzte Arbeitskosten)",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 6500,
+      "actualAmount": 6897.96,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-0c834b417b03",
+          "type": "invoice",
+          "date": "2025-09-03",
+          "reference": "Rechnung RE25/00184",
+          "amount": 6897.96,
+          "paid": true,
+          "notes": "Rechnung RE25/00184: 6897,96€ (03.09.2025) -wurde bei der Installateursrechnung herausgerechnet",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-22-wohnraumluftung",
+      "projectId": "house-project",
+      "name": "Wohnraumlüftung",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 8000,
+      "actualAmount": 9456.02,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-97f6a44af41f",
+          "type": "invoice",
+          "date": "",
+          "reference": "Rechnung RE2026/0065",
+          "amount": 9456.02,
+          "paid": true,
+          "notes": "Rechnung RE2026/0065: 9456,02€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-23-entkalkungsanlage",
+      "projectId": "house-project",
+      "name": "Entkalkungsanlage",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 3564.84,
+      "actualAmount": 3778.57,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-b8b3120dee5c",
+          "type": "invoice",
+          "date": "",
+          "reference": "Rechnung RE2026/0065",
+          "amount": 2978.57,
+          "paid": true,
+          "notes": "Rechnung RE2026/0065: 2978,57€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-57d55f46c5d8",
+          "type": "payment",
+          "date": "2026-05-26",
+          "reference": "Bar (26.05.2026)",
+          "amount": 800,
+          "paid": true,
+          "notes": "Bar (26.05.2026): 800€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-24-elektriker",
+      "projectId": "house-project",
+      "name": "Elektriker",
+      "category": "Haus",
+      "status": "ongoing",
+      "plannedAmount": 61200,
+      "actualAmount": 19029.2,
+      "priority": null,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-cb932773ca0f",
+          "type": "invoice",
+          "date": "2024-04-10",
+          "reference": "Rechnung Nr. 20240256 (10.04.2024)",
+          "amount": 8400,
+          "paid": true,
+          "notes": "Rechnung Nr. 20240256 (10.04.2024): 8400€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-8083b2584ec7",
+          "type": "payment",
+          "date": "2025-07-12",
+          "reference": "Günther Bar (12.07.2025)",
+          "amount": 4000,
+          "paid": true,
+          "notes": "Günther Bar (12.07.2025): 4000€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-071059904aea",
+          "type": "invoice",
+          "date": "2025-07-27",
+          "reference": "Rechnung Nr. 20250553 (27.07.2025)",
+          "amount": 6629.2,
+          "paid": true,
+          "notes": "Rechnung Nr. 20250553 (27.07.2025): 6629,20€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-25-netzanschlussgebuhr",
+      "projectId": "house-project",
+      "name": "Netzanschlussgebühr",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 3818.4,
+      "actualAmount": 3818.4,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-26-stromkosten",
+      "projectId": "house-project",
+      "name": "Stromkosten",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 3000,
+      "actualAmount": 1112.81,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-99ebfc356334",
+          "type": "invoice",
+          "date": "2025-06-11",
+          "reference": "Rechnung-Nr 108019/10/2025",
+          "amount": 916.81,
+          "paid": true,
+          "notes": "Rechnung-Nr 108019/10/2025: 916,81€ (11.06.2025)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-6b3ad1598cc8",
+          "type": "invoice",
+          "date": "",
+          "reference": "RechNr 662804/20/2025 (06.08.205)",
+          "amount": 98,
+          "paid": true,
+          "notes": "RechNr 662804/20/2025 (06.08.205): 98€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-e92c6fc2e484",
+          "type": "invoice",
+          "date": "2025-09-08",
+          "reference": "RechNr. 755855/20/2025 (08.09.2025)",
+          "amount": 98,
+          "paid": true,
+          "notes": "RechNr. 755855/20/2025 (08.09.2025): 98€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-27-estrich-schuttung-tirttschalldammplatten",
+      "projectId": "house-project",
+      "name": "Estrich + Schüttung + Tirttschalldämmplatten",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 12500,
+      "actualAmount": 12000,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-43776c812fa9",
+          "type": "invoice",
+          "date": "",
+          "reference": "Teilrechnung 1 240258/207 (31.09.2025)",
+          "amount": 12000,
+          "paid": true,
+          "notes": "Teilrechnung 1 240258/207 (31.09.2025): 12000€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-28-holzboden-sockelleiste-verlegen-fitnessraum-handlauf-stiege",
+      "projectId": "house-project",
+      "name": "Holzboden + Sockelleiste + verlegen + Fitnessraum + Handlauf Stiege",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 18679.54,
+      "actualAmount": 17549.04,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-707ff4ff93e6",
+          "type": "invoice",
+          "date": "2025-08-07",
+          "reference": "Teilrechnung 2 240266/570 (07.08.2025)",
+          "amount": 12000,
+          "paid": true,
+          "notes": "Teilrechnung 2 240266/570 (07.08.2025): 12000€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-81c7831ae621",
+          "type": "payment",
+          "date": "2025-12-06",
+          "reference": "Bar (06.12.2025)",
+          "amount": 3500,
+          "paid": true,
+          "notes": "Bar (06.12.2025): 3500€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-53e82e64dc1d",
+          "type": "invoice",
+          "date": "2025-12-10",
+          "reference": "Schlussrechnung",
+          "amount": 2049.04,
+          "paid": true,
+          "notes": "Schlussrechnung: 240264/945 (10.12.2025): 2049,04€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-29-fliesen-verlegen",
+      "projectId": "house-project",
+      "name": "Fliesen + verlegen",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 20000,
+      "actualAmount": 23550,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-9953dfb5555b",
+          "type": "invoice",
+          "date": "2025-07-11",
+          "reference": "Rechnungs-Nr",
+          "amount": 18870.11,
+          "paid": true,
+          "notes": "Rechnungs-Nr: RE-25-1078 (11.07.2025): 18870,11€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-148ffb80ad08",
+          "type": "payment",
+          "date": "2025-07-11",
+          "reference": "Bar (11.07.2025)",
+          "amount": 4000,
+          "paid": true,
+          "notes": "Bar (11.07.2025): 4000€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-c988b05e3412",
+          "type": "payment",
+          "date": "2025-12-03",
+          "reference": "Bar - Sockelleisten und Technikraum (03.12.2025)",
+          "amount": 680,
+          "paid": true,
+          "notes": "Bar - Sockelleisten und Technikraum (03.12.2025): 680 €",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-30-industrieboden-garage",
+      "projectId": "house-project",
+      "name": "Industrieboden Garage",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 3550,
+      "actualAmount": 3550,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-3a544f26c657",
+          "type": "payment",
+          "date": "2025-10-27",
+          "reference": "Bar (27.10.2025)",
+          "amount": 3550,
+          "paid": true,
+          "notes": "Bar (27.10.2025): 3550€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-31-auenputz",
+      "projectId": "house-project",
+      "name": "Außenputz",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 30000,
+      "actualAmount": 27823.76,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-69afba2c0b99",
+          "type": "invoice",
+          "date": "2024-09-18",
+          "reference": "1.Teilrechnung (18.09.2024)",
+          "amount": 14400,
+          "paid": true,
+          "notes": "1.Teilrechnung (18.09.2024): 14400€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-df973d10222e",
+          "type": "invoice",
+          "date": "2024-10-17",
+          "reference": "Rechnung 194/2024 (17.10.2024)",
+          "amount": 9923.76,
+          "paid": true,
+          "notes": "Rechnung 194/2024 (17.10.2024): 9923,76€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-641f971b6274",
+          "type": "payment",
+          "date": "",
+          "reference": "Bar",
+          "amount": 3500,
+          "paid": true,
+          "notes": "Bar: 3500€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-32-gemeindeabgaben",
+      "projectId": "house-project",
+      "name": "Gemeindeabgaben",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 22000,
+      "actualAmount": 13179.92,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-54500e1698b4",
+          "type": "payment",
+          "date": "",
+          "reference": "259,30€",
+          "amount": 259.3,
+          "paid": true,
+          "notes": "259,30€: Baubewilligung",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-bbfcff949e4c",
+          "type": "payment",
+          "date": "",
+          "reference": "3788,48€",
+          "amount": 3788.48,
+          "paid": true,
+          "notes": "3788,48€: Verkehrsflächenbeitrag",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-cce429883349",
+          "type": "invoice",
+          "date": "2024-07-29",
+          "reference": "4695,84€",
+          "amount": 4695.84,
+          "paid": true,
+          "notes": "4695,84€: Kanalanschlussgebühr (29.07.2024)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-100de08aaf16",
+          "type": "invoice",
+          "date": "2024-07-29",
+          "reference": "3365,86€",
+          "amount": 3365.86,
+          "paid": true,
+          "notes": "3365,86€: Wasserleitungsanschlussgebühr (29.07.2024)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2379b3df1d69",
+          "type": "payment",
+          "date": "2024-08-05",
+          "reference": "20,16€",
+          "amount": 20.16,
+          "paid": true,
+          "notes": "20,16€: Grundsteuer (05.08.2024)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-4865db18c221",
+          "type": "payment",
+          "date": "",
+          "reference": "987,96€",
+          "amount": 987.96,
+          "paid": true,
+          "notes": "987,96€: Wasserleitung-Herstellung",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-8d6ce9f22aa4",
+          "type": "payment",
+          "date": "2024-11-05",
+          "reference": "42,16€",
+          "amount": 42.16,
+          "paid": true,
+          "notes": "42,16€: Grundsteuer u. Wasser (05.11.2024)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-30c18baf3315",
+          "type": "payment",
+          "date": "2025-05-07",
+          "reference": "20,016€",
+          "amount": 16,
+          "paid": true,
+          "notes": "20,016€: Gemeindeabgabe (07.05.2025)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-7f1f6f5684e0",
+          "type": "invoice",
+          "date": "2025-08-07",
+          "reference": "37,40€",
+          "amount": 37.4,
+          "paid": true,
+          "notes": "37,40€: Kostenvorschreibung Baufertigstellung (07.08.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-33-maler-spachteln",
+      "projectId": "house-project",
+      "name": "Maler + Spachteln",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 20000,
+      "actualAmount": 18800,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-b82d6ae4c785",
+          "type": "payment",
+          "date": "2025-07-31",
+          "reference": "Wohlmut Bar (31.07.2025)",
+          "amount": 1300,
+          "paid": true,
+          "notes": "Wohlmut Bar (31.07.2025): 10000€ Wohlmut Bar (18.02.2026): 1300€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-9a9cc9c179eb",
+          "type": "invoice",
+          "date": "2025-07-01",
+          "reference": "Rech. Nr",
+          "amount": 0,
+          "paid": true,
+          "notes": "Rech. Nr: 2025-44 (01.07.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-34-inneneinrichtung-bad",
+      "projectId": "house-project",
+      "name": "Inneneinrichtung: Bad",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 10500,
+      "actualAmount": 10500,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-b0b64078cfc0",
+          "type": "invoice",
+          "date": "2025-07-14",
+          "reference": "Rechnung RE250229 (14.07.2025)",
+          "amount": 10500,
+          "paid": true,
+          "notes": "Rechnung RE250229 (14.07.2025): 10500€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-35-inneneinrichtung-gaderobe",
+      "projectId": "house-project",
+      "name": "Inneneinrichtung: Gaderobe",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 10808.67,
+      "actualAmount": 11181.39,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-161d8aad8d7e",
+          "type": "invoice",
+          "date": "2025-10-21",
+          "reference": "Rechnung 2025-135 (21.10.2025)",
+          "amount": 0,
+          "paid": true,
+          "notes": "Rechnung 2025-135 (21.10.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-36-inneneinrichtung-wcs",
+      "projectId": "house-project",
+      "name": "Inneneinrichtung: WCs",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 4239.76,
+      "actualAmount": 4001.83,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-af73f495cea3",
+          "type": "invoice",
+          "date": "2025-10-21",
+          "reference": "Rechnung 2025-135 (21.10.2025)",
+          "amount": 0,
+          "paid": true,
+          "notes": "Rechnung 2025-135 (21.10.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-37-inneneinrichtung-kuche-esszimmer",
+      "projectId": "house-project",
+      "name": "Inneneinrichtung: Küche + Esszimmer",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 48890,
+      "actualAmount": 48890,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-8b3910437be5",
+          "type": "invoice",
+          "date": "2025-07-14",
+          "reference": "Rechnung RE250231 (14.07.2025)",
+          "amount": 48890,
+          "paid": true,
+          "notes": "Rechnung RE250231 (14.07.2025): 48890€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-38-inneneinrichtung-speis",
+      "projectId": "house-project",
+      "name": "Inneneinrichtung: Speis",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 3500,
+      "actualAmount": 2880.98,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-25fba36c9ffe",
+          "type": "invoice",
+          "date": "2026-01-02",
+          "reference": "Rechnung ATINV260 0000 0275791",
+          "amount": 2880.98,
+          "paid": true,
+          "notes": "Rechnung ATINV260 0000 0275791: 2880,98 € (02.01.2026)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-39-inneneinrichtung-hwr",
+      "projectId": "house-project",
+      "name": "Inneneinrichtung: HWR",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 13054.32,
+      "actualAmount": 13124.32,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-ffdc20704303",
+          "type": "payment",
+          "date": "2026-05-02",
+          "reference": "Rothner Baustoffe Polokalrohre für Wäscheabwurf (02.05.2026)",
+          "amount": 304.32,
+          "paid": true,
+          "notes": "Rothner Baustoffe Polokalrohre für Wäscheabwurf (02.05.2026): 304,32€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-6e31e333fe3d",
+          "type": "invoice",
+          "date": "2026-06-26",
+          "reference": "Gupfinger Rechnung RE260209 (26.06.2026)",
+          "amount": 12820,
+          "paid": true,
+          "notes": "Gupfinger Rechnung RE260209 (26.06.2026): 12820€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-40-inneneinrichtung-sprossenwand-fitnessraum",
+      "projectId": "house-project",
+      "name": "Inneneinrichtung: Sprossenwand Fitnessraum",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 615,
+      "actualAmount": 615,
+      "priority": null,
+      "notes": "Nalamoves",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-41-lampen",
+      "projectId": "house-project",
+      "name": "Lampen",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 6500,
+      "actualAmount": 6301.99,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-02bf9f8bb31c",
+          "type": "invoice",
+          "date": "2025-05-28",
+          "reference": "Rechnungs-Nr 0591858-B",
+          "amount": 1754.97,
+          "paid": true,
+          "notes": "Rechnungs-Nr 0591858-B: 1754,97€ (28.05.2025) (Elektronetshop)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-17c4d8db2ac7",
+          "type": "invoice",
+          "date": "2025-05-28",
+          "reference": "Rechnungs-Nr. K10005-R4059041",
+          "amount": 139.08,
+          "paid": true,
+          "notes": "Rechnungs-Nr. K10005-R4059041: 139,08€ (28.05.2025) (Elektroshop Wagner)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-c64b70713b2f",
+          "type": "invoice",
+          "date": "2025-05-28",
+          "reference": "Rechnungs-Nr. 25-12885",
+          "amount": 166.02,
+          "paid": true,
+          "notes": "Rechnungs-Nr. 25-12885: 166,02€ (28.05.2025) (Tela GmbH)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-619b771d6f5e",
+          "type": "invoice",
+          "date": "2025-06-04",
+          "reference": "Rechnungs-Nr. RE036929",
+          "amount": 384.54,
+          "paid": true,
+          "notes": "Rechnungs-Nr. RE036929: 384,54 (04.06.2025) (AGOF Store)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-63cedb397a00",
+          "type": "invoice",
+          "date": "2025-07-14",
+          "reference": "Rechnung RE250228 (14.07.2025)",
+          "amount": 3370,
+          "paid": true,
+          "notes": "Rechnung RE250228 (14.07.2025): 3370€ (Gupfinger)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-43df271d29b8",
+          "type": "invoice",
+          "date": "2025-08-22",
+          "reference": "Rechnung RE250239 (22.08.2025)",
+          "amount": 330,
+          "paid": true,
+          "notes": "Rechnung RE250239 (22.08.2025): 330€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-cf5247293508",
+          "type": "payment",
+          "date": "",
+          "reference": "Led Schiene Fitnessraum",
+          "amount": 26.21,
+          "paid": true,
+          "notes": "Led Schiene Fitnessraum : 26,21€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2d1e8f0b0bcb",
+          "type": "invoice",
+          "date": "",
+          "reference": "LED Bänder Fitnessraum und Spiegel Gang Rechnung_R123087",
+          "amount": 131.17,
+          "paid": true,
+          "notes": "LED Bänder Fitnessraum und Spiegel Gang Rechnung_R123087: 131,17€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-42-groer-spiegel-im-gang-eg-schublade",
+      "projectId": "house-project",
+      "name": "Großer Spiegel im Gang EG + Schublade",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 1500,
+      "actualAmount": 1228.86,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-765cd627ad7f",
+          "type": "payment",
+          "date": "",
+          "reference": "Spiegelkasten (13.11.)",
+          "amount": 477.84,
+          "paid": true,
+          "notes": "Spiegelkasten (13.11.): 477,84 €",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-5a548d011d8c",
+          "type": "invoice",
+          "date": "2026-03-25",
+          "reference": "Spiegel (25.03.2026)",
+          "amount": 751.02,
+          "paid": true,
+          "notes": "Spiegel (25.03.2026): 751,02 (Tumler Rechnung 15484)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-43-vorhangschienen",
+      "projectId": "house-project",
+      "name": "Vorhangschienen",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 1700,
+      "actualAmount": 1480,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-24991d0620f6",
+          "type": "payment",
+          "date": "2024-10-08",
+          "reference": "1480,00 € (08.10.2024, RE240326)",
+          "amount": 1480,
+          "paid": true,
+          "notes": "1480,00 € (08.10.2024, RE240326)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-44-vorhange",
+      "projectId": "house-project",
+      "name": "Vorhänge",
+      "category": "Inneneinrichtung",
+      "status": "ongoing",
+      "plannedAmount": 3300,
+      "actualAmount": 443.97,
+      "priority": null,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-c5405493cc0d",
+          "type": "payment",
+          "date": "",
+          "reference": "Vorhänge Schlafzimmer",
+          "amount": 220,
+          "paid": true,
+          "notes": "Vorhänge Schlafzimmer: 220€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-3f28a18a27fd",
+          "type": "payment",
+          "date": "",
+          "reference": "Plissee WC OG",
+          "amount": 104,
+          "paid": true,
+          "notes": "Plissee WC OG: 104€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-a1081849e6c3",
+          "type": "payment",
+          "date": "",
+          "reference": "Vorhangschienen XXXLutz",
+          "amount": 119.97,
+          "paid": true,
+          "notes": "Vorhangschienen XXXLutz: 119,97€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-45-saulen-fur-terrassenuberdachung",
+      "projectId": "house-project",
+      "name": "Säulen für Terrassenüberdachung",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 2000,
+      "actualAmount": 1285,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-f673cdb2a8f4",
+          "type": "payment",
+          "date": "2025-02-13",
+          "reference": "Bar (13.02.2025)",
+          "amount": 1285,
+          "paid": true,
+          "notes": "Bar (13.02.2025): 1285€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-46-metalleiste-fur-gargeneinfahrt-rigol",
+      "projectId": "house-project",
+      "name": "Metalleiste für Gargeneinfahrt + Rigol",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 500,
+      "actualAmount": 2615,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-0c326d7d05f9",
+          "type": "payment",
+          "date": "2025-01-10",
+          "reference": "Montage Bar (Weisshaidinger Gernot 10.01.2025)",
+          "amount": 100,
+          "paid": true,
+          "notes": "Montage Bar (Weisshaidinger Gernot 10.01.2025): 100€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2bb00d0cfb52",
+          "type": "payment",
+          "date": "2025-02-13",
+          "reference": "Bar (13.02.2025)",
+          "amount": 2515,
+          "paid": true,
+          "notes": "Bar (13.02.2025): 2515€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-47-fensterbanke-innen",
+      "projectId": "house-project",
+      "name": "Fensterbänke innen",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 2000,
+      "actualAmount": 711.5,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-48-holzschalung-aussen",
+      "projectId": "house-project",
+      "name": "Holzschalung Aussen",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 3730.74,
+      "actualAmount": 3618.82,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-49-montage-holzschalung-aussen",
+      "projectId": "house-project",
+      "name": "Montage Holzschalung Aussen",
+      "category": "Haus",
+      "status": "ongoing",
+      "plannedAmount": 1500,
+      "actualAmount": 0,
+      "priority": null,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-50-glaselement-stiege",
+      "projectId": "house-project",
+      "name": "Glaselement Stiege",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 841,
+      "actualAmount": 791.2,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-9ada9be03114",
+          "type": "invoice",
+          "date": "2025-09-16",
+          "reference": "Rechnung-Nr.",
+          "amount": 0,
+          "paid": true,
+          "notes": "Rechnung-Nr.: 15288 (16.09.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-51-pv-anlage",
+      "projectId": "house-project",
+      "name": "PV-Anlage",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 14500,
+      "actualAmount": 11313,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-ecddce709dcd",
+          "type": "invoice",
+          "date": "2024-12-18",
+          "reference": "Teilrechnung Nr. RE-1057 (18.12.2024)",
+          "amount": 7956,
+          "paid": true,
+          "notes": "Teilrechnung Nr. RE-1057 (18.12.2024): 7956,00€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-91723aa4b1b7",
+          "type": "invoice",
+          "date": "2025-04-22",
+          "reference": "Schlussrechnung Nr",
+          "amount": 2297,
+          "paid": true,
+          "notes": "Schlussrechnung Nr: RE-1108 (22.04.2025): 2297,00€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-5ad1127a913d",
+          "type": "payment",
+          "date": "2025-01-10",
+          "reference": "Montage Bar (10.01.2025)",
+          "amount": 1060,
+          "paid": true,
+          "notes": "Montage Bar (10.01.2025): 1060€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-52-brandmelder",
+      "projectId": "house-project",
+      "name": "Brandmelder",
+      "category": "Haus",
+      "status": "ongoing",
+      "plannedAmount": 300,
+      "actualAmount": 0,
+      "priority": null,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-53-notarkosten",
+      "projectId": "house-project",
+      "name": "Notarkosten",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 10000,
+      "actualAmount": 4983.42,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-143c95bd6076",
+          "type": "payment",
+          "date": "",
+          "reference": "510,00€",
+          "amount": 510,
+          "paid": true,
+          "notes": "510,00€: Partnerschaftsvertrag",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-15ebd40fca97",
+          "type": "invoice",
+          "date": "",
+          "reference": "149,42€ Honorarnote Unterschriftsbeglaubigung Kredit Raiffeisenbank",
+          "amount": 149.42,
+          "paid": true,
+          "notes": "149,42€ Honorarnote Unterschriftsbeglaubigung Kredit Raiffeisenbank",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-4a7398a6f514",
+          "type": "payment",
+          "date": "",
+          "reference": "Notarkosten Kredit (Grundbucheintrag)",
+          "amount": 4277,
+          "paid": true,
+          "notes": "Notarkosten Kredit (Grundbucheintrag): 4277€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-1ff57b3d69bc",
+          "type": "invoice",
+          "date": "2025-03-18",
+          "reference": "Eintragegebühr Pfandrecht bei Gericht (18.03.2025)",
+          "amount": 47,
+          "paid": true,
+          "notes": "Eintragegebühr Pfandrecht bei Gericht (18.03.2025) :47,00€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-54-essen-und-getranke",
+      "projectId": "house-project",
+      "name": "Essen und Getränke",
+      "category": "Sonstiges",
+      "status": "completed",
+      "plannedAmount": 2500,
+      "actualAmount": 2126.54,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-d551ba3630f4",
+          "type": "payment",
+          "date": "",
+          "reference": "30 Kisten Bier",
+          "amount": 563.7,
+          "paid": true,
+          "notes": "30 Kisten Bier: 563,70€ (inkl. Pfand)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-861e740a8e8e",
+          "type": "payment",
+          "date": "",
+          "reference": "5 Kisten Limo u. 2 Kisten Spritzer",
+          "amount": 99.95,
+          "paid": true,
+          "notes": "5 Kisten Limo u. 2 Kisten Spritzer: 99,95€ (inkl. Pfand)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-9694df90dc3e",
+          "type": "payment",
+          "date": "",
+          "reference": "Verpflegung (Jause, Getränke,…) vom 24.05. bis 02.06.",
+          "amount": 385.85,
+          "paid": true,
+          "notes": "Verpflegung (Jause, Getränke,…) vom 24.05. bis 02.06.: 385,85",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-0ae88babede0",
+          "type": "payment",
+          "date": "",
+          "reference": "Essen 03.06 bis 09.06.",
+          "amount": 230.72,
+          "paid": true,
+          "notes": "Essen 03.06 bis 09.06.: 230,72€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2bce9525d2b3",
+          "type": "payment",
+          "date": "2024-06-27",
+          "reference": "40 Kisten Bier(27.06.2024)",
+          "amount": 665.2,
+          "paid": true,
+          "notes": "40 Kisten Bier(27.06.2024): 665,20€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-82bd8e854692",
+          "type": "payment",
+          "date": "2024-08-05",
+          "reference": "Verpflegung (05.08.2024)",
+          "amount": 181.12,
+          "paid": true,
+          "notes": "Verpflegung (05.08.2024): 181,12€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-55-werkzeug",
+      "projectId": "house-project",
+      "name": "Werkzeug",
+      "category": "Sonstiges",
+      "status": "completed",
+      "plannedAmount": 1000,
+      "actualAmount": 1556.37,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-f6626a0bf8fa",
+          "type": "payment",
+          "date": "",
+          "reference": "Hammer, Nagelbeutel, Kochtopf, Handschuhe",
+          "amount": 256.49,
+          "paid": true,
+          "notes": "Hammer, Nagelbeutel, Kochtopf, Handschuhe: 256,49€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-b69ac4de244c",
+          "type": "payment",
+          "date": "",
+          "reference": "Akkuschrauber",
+          "amount": 252.1,
+          "paid": true,
+          "notes": "Akkuschrauber: 252,10 €",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-7d875dcf628c",
+          "type": "payment",
+          "date": "",
+          "reference": "Schaufel, Besen, Mülltrennsystem,…",
+          "amount": 232.09,
+          "paid": true,
+          "notes": "Schaufel, Besen, Mülltrennsystem,…: 232,09€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2df58dcd11bb",
+          "type": "payment",
+          "date": "",
+          "reference": "Schaumpistole, Gardena Reinigungsspritze",
+          "amount": 23.4,
+          "paid": true,
+          "notes": "Schaumpistole, Gardena Reinigungsspritze: 23,40€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-269918a98308",
+          "type": "payment",
+          "date": "",
+          "reference": "Wasserwaage u. Flexscheiben",
+          "amount": 43.7,
+          "paid": true,
+          "notes": "Wasserwaage u. Flexscheiben: 43,70€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-57366fdb7054",
+          "type": "payment",
+          "date": "",
+          "reference": "Akkuwinkelschleifer",
+          "amount": 139.9,
+          "paid": true,
+          "notes": "Akkuwinkelschleifer: 139,90€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2e6e742ce6af",
+          "type": "payment",
+          "date": "",
+          "reference": "Akkuhandkreissäge",
+          "amount": 207.53,
+          "paid": true,
+          "notes": "Akkuhandkreissäge: 207,53€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-cd526dc3d85e",
+          "type": "payment",
+          "date": "",
+          "reference": "Schutzbrille und Lochbohrer",
+          "amount": 21.9,
+          "paid": true,
+          "notes": "Schutzbrille und Lochbohrer: 21,90€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-7b59baeaacf0",
+          "type": "payment",
+          "date": "",
+          "reference": "Lochborher",
+          "amount": 38.3,
+          "paid": true,
+          "notes": "Lochborher: 38,30€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-bcfa4cb6b1fa",
+          "type": "payment",
+          "date": "",
+          "reference": "Baustrahler",
+          "amount": 27.42,
+          "paid": true,
+          "notes": "Baustrahler: 27,42€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-2655104225cc",
+          "type": "payment",
+          "date": "",
+          "reference": "Akku-Stichsäge und Sägeblätter",
+          "amount": 212.79,
+          "paid": true,
+          "notes": "Akku-Stichsäge und Sägeblätter: 212,79€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-3df5e3d79d0f",
+          "type": "payment",
+          "date": "",
+          "reference": "Alu-Wasserwaage",
+          "amount": 57.59,
+          "paid": true,
+          "notes": "Alu-Wasserwaage: 57,59€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-a6ee3116d52d",
+          "type": "invoice",
+          "date": "",
+          "reference": "Froschauer Rechnung",
+          "amount": 25.18,
+          "paid": true,
+          "notes": "Froschauer Rechnung: 25,18",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-56-gefrierschrank",
+      "projectId": "house-project",
+      "name": "Gefrierschrank",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 1000,
+      "actualAmount": 900,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-70096ce7f40b",
+          "type": "invoice",
+          "date": "2025-07-25",
+          "reference": "Rechnung ETECH (25.07.2025)",
+          "amount": 900,
+          "paid": true,
+          "notes": "Rechnung ETECH (25.07.2025): 900€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-57-terrasse-eingangsbreich-und-gang-fliesen-splittbeton-ca-95-qm",
+      "projectId": "house-project",
+      "name": "Terrasse, Eingangsbreich und Gang (Fliesen + Splittbeton) ca. 95 qm",
+      "category": "Garten",
+      "status": "completed",
+      "plannedAmount": 20000,
+      "actualAmount": 18180.57,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-5a3414ccbd4f",
+          "type": "invoice",
+          "date": "2026-05-07",
+          "reference": "Hannes Bauer Rechnung-Nr.",
+          "amount": 8118,
+          "paid": true,
+          "notes": "Hannes Bauer Rechnung-Nr.:AR-394 (07.05.2026): 8118,00€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-97dba8841689",
+          "type": "payment",
+          "date": "2026-05-17",
+          "reference": "Kasberger Fußabstreifer (17.05.2026)",
+          "amount": 415.74,
+          "paid": true,
+          "notes": "Kasberger Fußabstreifer (17.05.2026): 415,74€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-c112d69df4da",
+          "type": "payment",
+          "date": "2026-05-22",
+          "reference": "Bar (22.05.2026)",
+          "amount": 2500,
+          "paid": true,
+          "notes": "Bar (22.05.2026): 2500€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-e2acd2db9fff",
+          "type": "invoice",
+          "date": "2026-06-18",
+          "reference": "Hannes Bauer Rechnung-Nr.",
+          "amount": 5632.54,
+          "paid": true,
+          "notes": "Hannes Bauer Rechnung-Nr.: AR-402 (18.06.2026): 5632,54€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-e32f0888280c",
+          "type": "invoice",
+          "date": "2026-06-30",
+          "reference": "Leitner Rechnung-Nr. 260380 (30.06.2026)",
+          "amount": 1014.29,
+          "paid": true,
+          "notes": "Leitner Rechnung-Nr. 260380 (30.06.2026): 1014,29€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-58-feuerloscher",
+      "projectId": "house-project",
+      "name": "Feuerlöscher",
+      "category": "Sonstiges",
+      "status": "completed",
+      "plannedAmount": 150,
+      "actualAmount": 169.92,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-492f395734ee",
+          "type": "payment",
+          "date": "2025-08-04",
+          "reference": "Amazonbestellung Andi (04.08.2025)",
+          "amount": 169.92,
+          "paid": true,
+          "notes": "Amazonbestellung Andi (04.08.2025): 169,92€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-59-werkstatteinrichtung",
+      "projectId": "house-project",
+      "name": "Werkstatteinrichtung",
+      "category": "Inneneinrichtung",
+      "status": "completed",
+      "plannedAmount": 1400,
+      "actualAmount": 1496.41,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-3e33cc1e232a",
+          "type": "payment",
+          "date": "2025-12-05",
+          "reference": "Hornbach Unterschränke Werkbank (05.12.2025)",
+          "amount": 478.38,
+          "paid": true,
+          "notes": "Hornbach Unterschränke Werkbank (05.12.2025): 478,38€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-18edaa65ca7a",
+          "type": "payment",
+          "date": "2026-02-09",
+          "reference": "Hornbach Kästen Technikraum und Garage Hornbach_Re_9046362948 (09.02.2026)",
+          "amount": 1018.03,
+          "paid": true,
+          "notes": "Hornbach Kästen Technikraum und Garage Hornbach_Re_9046362948 (09.02.2026): 1018,03€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-60-erde-anschutten-bagger-material-zierkies",
+      "projectId": "house-project",
+      "name": "Erde Anschütten (Bagger, Material) + Zierkies",
+      "category": "Garten",
+      "status": "completed",
+      "plannedAmount": 6500,
+      "actualAmount": 7494.92,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-64bb6a672f4e",
+          "type": "invoice",
+          "date": "2025-11-11",
+          "reference": "Rechnung Nr. 250802",
+          "amount": 5694.92,
+          "paid": true,
+          "notes": "Rechnung Nr. 250802: 5694,92€ (11.11.2025)",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-6031511597c8",
+          "type": "payment",
+          "date": "2025-11-28",
+          "reference": "Bar",
+          "amount": 1800,
+          "paid": true,
+          "notes": "Bar: 1800€ (28.11.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-61-gartenfrase-rasen",
+      "projectId": "house-project",
+      "name": "Gartenfräse + Rasen",
+      "category": "Garten",
+      "status": "completed",
+      "plannedAmount": 1000,
+      "actualAmount": 537,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-a7bacd0710e3",
+          "type": "payment",
+          "date": "2025-10-21",
+          "reference": "Gartenfräse bar (21.10.2025)",
+          "amount": 245,
+          "paid": true,
+          "notes": "Gartenfräse bar (21.10.2025): 245€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-ddab543c71bd",
+          "type": "payment",
+          "date": "2025-10-22",
+          "reference": "Gaderer Rudi bar (22.10.2025)",
+          "amount": 100,
+          "paid": true,
+          "notes": "Gaderer Rudi bar (22.10.2025): 100€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-e469c1819bfb",
+          "type": "payment",
+          "date": "2025-11-04",
+          "reference": "Gaderer Rasensamen (04.11.2025)",
+          "amount": 192,
+          "paid": true,
+          "notes": "Gaderer Rasensamen (04.11.2025): 192€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-62-gartenplan",
+      "projectId": "house-project",
+      "name": "Gartenplan",
+      "category": "Garten",
+      "status": "completed",
+      "plannedAmount": 700,
+      "actualAmount": 700,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-5c3aad351e53",
+          "type": "invoice",
+          "date": "2026-04-21",
+          "reference": "Garten Schmid Rechnung Nr. 250663 (21.04.2026)",
+          "amount": 700,
+          "paid": true,
+          "notes": "Garten Schmid Rechnung Nr. 250663 (21.04.2026): 700€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-63-gartenpflanzen",
+      "projectId": "house-project",
+      "name": "Gartenpflanzen",
+      "category": "Garten",
+      "status": "ongoing",
+      "plannedAmount": 4300,
+      "actualAmount": 3020.25,
+      "priority": null,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-d7bd77c4cf58",
+          "type": "invoice",
+          "date": "2026-05-06",
+          "reference": "Alois Stöckl Rechnung Nr. 261637 (06.05.2026)",
+          "amount": 2880.61,
+          "paid": true,
+          "notes": "Alois Stöckl Rechnung Nr. 261637 (06.05.2026): 2880,61€",
+          "importedFromNotes": true
+        },
+        {
+          "id": "legacy-f0f58f59588b",
+          "type": "payment",
+          "date": "2026-06-26",
+          "reference": "OBI Rindenmulch und Polokalrohr für Dachrinne (26.06.2026)",
+          "amount": 139.64,
+          "paid": true,
+          "notes": "OBI Rindenmulch und Polokalrohr für Dachrinne (26.06.2026): 139,64€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-64-briefkasten",
+      "projectId": "house-project",
+      "name": "Briefkasten",
+      "category": "Haus",
+      "status": "completed",
+      "plannedAmount": 0,
+      "actualAmount": 64.44,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-2adcf1c8b602",
+          "type": "invoice",
+          "date": "2025-06-27",
+          "reference": "Bestellnummer 62597UR85TB",
+          "amount": 64.44,
+          "paid": true,
+          "notes": "Bestellnummer 62597UR85TB: 64,44€ (27.06.2025)",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-65-rasenroboter",
+      "projectId": "house-project",
+      "name": "Rasenroboter",
+      "category": "Garten",
+      "status": "completed",
+      "plannedAmount": 2000,
+      "actualAmount": 1522.5,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-66-gleicherfeier",
+      "projectId": "house-project",
+      "name": "Gleicherfeier",
+      "category": "Sonstiges",
+      "status": "completed",
+      "plannedAmount": 1500,
+      "actualAmount": 400,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-67-technikraum-hochdruckreiniger",
+      "projectId": "house-project",
+      "name": "Technikraum: Hochdruckreiniger",
+      "category": "Sonstiges",
+      "status": "completed",
+      "plannedAmount": 339,
+      "actualAmount": 339,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-68-technikraum-kompressor",
+      "projectId": "house-project",
+      "name": "Technikraum: Kompressor",
+      "category": "Sonstiges",
+      "status": "completed",
+      "plannedAmount": 167.8,
+      "actualAmount": 167.8,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-69-gartenmobel",
+      "projectId": "house-project",
+      "name": "Gartenmöbel",
+      "category": "Garten",
+      "status": "completed",
+      "plannedAmount": 5000,
+      "actualAmount": 3314.66,
+      "priority": null,
+      "notes": "",
+      "completed": true,
+      "createdAt": "2026-08-20T00:00:00.000Z",
+      "documents": [
+        {
+          "id": "legacy-068153614315",
+          "type": "invoice",
+          "date": "2026-04-23",
+          "reference": "Gartentisch Sklum Rechnung 309164238 (23.04.2026)",
+          "amount": 2509,
+          "paid": true,
+          "notes": "Gartentisch Sklum Rechnung 309164238 (23.04.2026): 805,66€ Gartenstühle (11.06.02026): 2509€",
+          "importedFromNotes": true
+        }
+      ]
+    },
+    {
+      "id": "house-70-randstein-entlang-strae",
+      "projectId": "house-project",
+      "name": "Randstein entlang Straße",
+      "category": "Garten",
+      "status": "ongoing",
+      "plannedAmount": 1500,
+      "actualAmount": 0,
+      "priority": null,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-78-terrasse-wind-und-sonnenschutz-z-b-vertikalmarkise",
+      "projectId": "house-project",
+      "name": "Terrasse: Wind und Sonnenschutz (z.B. Vertikalmarkise)",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 6000,
+      "actualAmount": 0,
+      "priority": 1,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-79-blumen-zufahrt-und-terrasse",
+      "projectId": "house-project",
+      "name": "Blumen Zufahrt und Terrasse",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 1,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-80-klimaanlage",
+      "projectId": "house-project",
+      "name": "Klimaanlage",
+      "category": "Haus",
+      "status": "planned",
+      "plannedAmount": 4000,
+      "actualAmount": 0,
+      "priority": 2,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-81-zufahrt-pflaster-teer-75-qm",
+      "projectId": "house-project",
+      "name": "Zufahrt: Pflaster/Teer (75 qm)",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 7500,
+      "actualAmount": 0,
+      "priority": 2,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-82-mauer-zu-auinger",
+      "projectId": "house-project",
+      "name": "Mauer zu Auinger",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 7000,
+      "actualAmount": 0,
+      "priority": 2,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-83-technikraum-wandhalterung-fur-schaufeln-besen",
+      "projectId": "house-project",
+      "name": "Technikraum: Wandhalterung für Schaufeln, Besen,…",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 150,
+      "actualAmount": 0,
+      "priority": 1,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-84-hwr-sichtschutz-blissee",
+      "projectId": "house-project",
+      "name": "HWR: Sichtschutz(Blissee,…)",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 250,
+      "actualAmount": 0,
+      "priority": 1,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-85-hwr-halterung-fur-gelben-sack",
+      "projectId": "house-project",
+      "name": "HWR: Halterung für gelben Sack",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 100,
+      "actualAmount": 0,
+      "priority": 1,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-86-kuche-ez-loftture",
+      "projectId": "house-project",
+      "name": "Küche/EZ: Lofttüre",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 5000,
+      "actualAmount": 0,
+      "priority": 1,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-87-bad-vorhange-plissee",
+      "projectId": "house-project",
+      "name": "Bad: Vorhänge/Plissee",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 250,
+      "actualAmount": 0,
+      "priority": 1,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-88-schlauchrolle-wasser",
+      "projectId": "house-project",
+      "name": "Schlauchrolle (Wasser)",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 500,
+      "actualAmount": 0,
+      "priority": 2,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-89-terrasse-zwei-liegen",
+      "projectId": "house-project",
+      "name": "Terrasse: zwei Liegen",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 800,
+      "actualAmount": 0,
+      "priority": 2,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-90-garten-wasserleitung-von-zisterne",
+      "projectId": "house-project",
+      "name": "Garten: Wasserleitung von Zisterne",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 1000,
+      "actualAmount": 0,
+      "priority": 2,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-91-fitnessraum-hexagon-hanteln",
+      "projectId": "house-project",
+      "name": "Fitnessraum: Hexagon Hanteln",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 800,
+      "actualAmount": 0,
+      "priority": 3,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-92-fitnessraum-regal-fur-hanteln-sonstiges",
+      "projectId": "house-project",
+      "name": "Fitnessraum: Regal für Hanteln/Sonstiges",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 200,
+      "actualAmount": 0,
+      "priority": 3,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-93-garage-aufbewahrung-fur-ski-hangeschranke",
+      "projectId": "house-project",
+      "name": "Garage: Aufbewahrung für Ski (Hängeschränke)",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 300,
+      "actualAmount": 0,
+      "priority": 3,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-94-stiege-eg-offenes-regalsystem-z-b-ikea",
+      "projectId": "house-project",
+      "name": "Stiege EG: Offenes Regalsystem (z.B. IKEA)",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 200,
+      "actualAmount": 0,
+      "priority": 3,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-95-gang-og-sprossenabtrennung-gelander",
+      "projectId": "house-project",
+      "name": "Gang OG: Sprossenabtrennung/Geländer",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 3,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-96-garten-zaun",
+      "projectId": "house-project",
+      "name": "Garten: Zaun",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 3,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-97-bad-lampen",
+      "projectId": "house-project",
+      "name": "Bad: Lampen",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 600,
+      "actualAmount": 0,
+      "priority": 4,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-98-garten-baum-bei-speis",
+      "projectId": "house-project",
+      "name": "Garten: Baum bei Speis",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 500,
+      "actualAmount": 0,
+      "priority": 4,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-99-garten-baum-sichtschutz",
+      "projectId": "house-project",
+      "name": "Garten: Baum Sichtschutz",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 500,
+      "actualAmount": 0,
+      "priority": 4,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-100-zufahrt-mullsystem",
+      "projectId": "house-project",
+      "name": "Zufahrt: Müllsystem",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 900,
+      "actualAmount": 0,
+      "priority": 4,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-101-fitnessraum-spiegel-gro",
+      "projectId": "house-project",
+      "name": "Fitnessraum:Spiegel groß",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 800,
+      "actualAmount": 0,
+      "priority": 5,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-102-terrasse-lounge-tisch",
+      "projectId": "house-project",
+      "name": "Terrasse: Lounge + Tisch",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 3500,
+      "actualAmount": 0,
+      "priority": 5,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-103-fitnessraum-fernseher",
+      "projectId": "house-project",
+      "name": "Fitnessraum: Fernseher",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 350,
+      "actualAmount": 0,
+      "priority": 6,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-104-garage-spind-hochschrank-mit-zwei-turen",
+      "projectId": "house-project",
+      "name": "Garage: Spind/Hochschrank mit zwei Türen",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 500,
+      "actualAmount": 0,
+      "priority": 6,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-105-buro-aktenschrank-verbau-wascheabwurf",
+      "projectId": "house-project",
+      "name": "Büro: Aktenschrank/Verbau Wäscheabwurf",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 5000,
+      "actualAmount": 0,
+      "priority": 6,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-106-uberwachungskameras",
+      "projectId": "house-project",
+      "name": "Überwachungskameras",
+      "category": "Haus",
+      "status": "planned",
+      "plannedAmount": 1200,
+      "actualAmount": 0,
+      "priority": 6,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-107-garten-hochbeet",
+      "projectId": "house-project",
+      "name": "Garten: Hochbeet",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 600,
+      "actualAmount": 0,
+      "priority": 6,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-108-kuche-ez-glasvitrine",
+      "projectId": "house-project",
+      "name": "Küche/EZ: Glasvitrine",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 2000,
+      "actualAmount": 0,
+      "priority": 7,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-109-dachboden-platten-uber-locher",
+      "projectId": "house-project",
+      "name": "Dachboden: Platten über Löcher",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 7,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-110-terrasse-zwei-sessel-tisch",
+      "projectId": "house-project",
+      "name": "Terrasse: zwei Sessel + Tisch",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 800,
+      "actualAmount": 0,
+      "priority": 7,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-111-wohnzimmer-sitzfenster-inkl-fensterwand",
+      "projectId": "house-project",
+      "name": "Wohnzimmer: Sitzfenster inkl. Fensterwand",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 11000,
+      "actualAmount": 0,
+      "priority": 8,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-112-gang-og-lampe-uber-stiege",
+      "projectId": "house-project",
+      "name": "Gang OG: Lampe über Stiege",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 600,
+      "actualAmount": 0,
+      "priority": 8,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-113-bad-bild-tapete",
+      "projectId": "house-project",
+      "name": "Bad: Bild/Tapete",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 8,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-114-kuche-ez-vorhange",
+      "projectId": "house-project",
+      "name": "Küche/EZ: Vorhänge",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 9,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-115-ankleideraum-schrank",
+      "projectId": "house-project",
+      "name": "Ankleideraum: Schrank",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 9,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-116-wohnzimmer-stehlampe",
+      "projectId": "house-project",
+      "name": "Wohnzimmer: Stehlampe",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 9,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-117-wohnzimmer-teppich",
+      "projectId": "house-project",
+      "name": "Wohnzimmer: Teppich",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 9,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-118-garten-feuerstelle",
+      "projectId": "house-project",
+      "name": "Garten: Feuerstelle",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 9,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-119-stromspeicher",
+      "projectId": "house-project",
+      "name": "Stromspeicher",
+      "category": "Haus",
+      "status": "planned",
+      "plannedAmount": 5000,
+      "actualAmount": 0,
+      "priority": 9,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-120-schlafzimmer-kommode-und-sessel",
+      "projectId": "house-project",
+      "name": "Schlafzimmer: Kommode und Sessel",
+      "category": "Inneneinrichtung",
+      "status": "planned",
+      "plannedAmount": 0,
+      "actualAmount": 0,
+      "priority": 10,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "house-121-garten-pool",
+      "projectId": "house-project",
+      "name": "Garten: Pool",
+      "category": "Garten",
+      "status": "planned",
+      "plannedAmount": 50000,
+      "actualAmount": 0,
+      "priority": 10,
+      "notes": "",
+      "completed": false,
+      "createdAt": "2026-08-20T00:00:00.000Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "item-1787232477806-ff703a56eb8798",
+      "createdAt": "2026-08-20T13:27:57.806Z",
+      "name": "Wohnraumlüftung",
+      "type": "technical",
+      "projectId": "house-project",
+      "investmentId": "house-18-installateur-ohne-zisterne-und-entkalkungsanlage",
+      "manufacturer": "Poloplast",
+      "model": "",
+      "serialNumber": "",
+      "location": "",
+      "purchaseDate": "",
+      "warrantyUntil": "",
+      "notes": "test",
+      "appointments": [
+        {
+          "id": "appointment-1787232460343-03c9da8ddda718",
+          "title": "Jährliche Wartung",
+          "date": "2026-11-02",
+          "recurrence": "yearly",
+          "completed": false
+        }
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "kontur-budget-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && wrangler pages dev .",
+    "build:app": "esbuild src/main.tsx --bundle --format=iife --platform=browser --target=es2020 --outfile=app-react.js --jsx=automatic",
+    "build": "npm run build:app",
+    "cf:dev": "npm run build && wrangler pages dev .",
+    "cf:deploy": "npm run build && wrangler pages deploy .",
+    "cf:d1:migrate": "wrangler d1 migrations apply kontur-db",
+    "cf:d1:apply-schema": "wrangler d1 execute kontur-db --file migrations/0001_schema.sql",
+    "typecheck": "tsc --noEmit",
+    "typecheck:watch": "tsc --noEmit --watch"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.4",
+    "@types/react-dom": "^18.3.1",
+    "esbuild": "^0.23.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.2",
+    "wrangler": "^4.30.0"
+  }
+}
